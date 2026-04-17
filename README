@@ -1,0 +1,23 @@
+# Proyecto Integrador – Base de Datos
+
+## 📌 Alumno
+Bruno Corbalán
+
+## 📌 Descripción
+Este proyecto consiste en el diseño de una base de datos para una empresa ficticia, organizada en tres áreas:
+
+- Ventas
+- Logística
+- Analytics
+
+Se implementan:
+- Esquemas
+- Tablas
+- Roles
+- Permisos
+
+## Contenido
+- Proyecto_Base_Datos.docx → Documento completo con script SQL y explicación
+
+## Objetivo
+Aplicar buenas prácticas de diseño de bases de datos, organización por esquemas y control de acceso mediante roles.
